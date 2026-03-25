@@ -1,0 +1,58 @@
+/* Conductor SDD — Developer Tools Dark Theme */
+/* Code-editor aesthetic: deep dark base, terminal-green accents, precise typography */
+:root.dark {
+  --background: 220 16% 4%;
+  --foreground: 210 17% 93%;
+  --primary: 210 17% 93%;
+  --primary-foreground: 220 16% 8%;
+  --secondary: 152 60% 52%;
+  --secondary-foreground: 220 16% 4%;
+  --muted: 220 14% 10%;
+  --muted-foreground: 215 14% 55%;
+
+  /* Accent & interactive — muted teal-green */
+  --accent: 168 50% 42%;
+  --accent-hover: 168 50% 36%;
+  --accent-foreground: 210 17% 96%;
+
+  /* Status colors */
+  --destructive: 0 72% 55%;
+  --destructive-foreground: 0 0% 98%;
+  --success: 152 60% 42%;
+  --success-foreground: 0 0% 98%;
+
+  /* Component surfaces */
+  --card: 220 16% 7%;
+  --card-foreground: 210 17% 93%;
+
+  --popover: 220 16% 8%;
+  --popover-foreground: 210 17% 93%;
+
+  /* Form colors */
+  --border: 220 12% 16%;
+  --input: 220 12% 16%;
+  --ring: 168 50% 42%;
+
+  /* Link colors */
+  --link: 168 50% 55%;
+  --link-hover: 168 50% 45%;
+  --link-visited: 168 40% 50%;
+
+  /* Glass effects */
+  --glass: 220 16% 4% / 0.4;
+
+  /* Chart colors */
+  --chart-1: 152 60% 52%;
+  --chart-2: 168 50% 42%;
+  --chart-3: 215 14% 55%;
+  --chart-4: 220 12% 25%;
+  --chart-5: 42 90% 60%;
+
+  --table-border-color: rgba(255, 255, 255, 0.06);
+  --user-message-bg-color: hsl(220 14% 10%);
+
+  /* Shimmer effect */
+  --shimmer-base: 210 17% 93%;
+  --shimmer-highlight: 152 60% 52%;
+  --shimmer-highlight-opacity: 0.5;
+}
